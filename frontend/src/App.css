@@ -1,0 +1,84 @@
+.container {
+  max-width: 500px;
+  margin: 50px auto;
+  text-align: center;
+  color: #fff;
+  font-family: 'Segoe UI', sans-serif;
+  margin-left: 700px;
+}
+
+.short-url-box {
+  background: #1e293b;
+  border: 1px solid #334155;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+.short-url-box a {
+  color: #38bdf8;
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+
+.short-url-box a:hover {
+  text-decoration: underline;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #334155;
+}
+
+.input-group button {
+  background: #0284c7;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.input-group button:hover {
+  background: #0369a1;
+}
+
+.admin-login {
+  display: flex;
+  gap: 10px;
+}
+
+.admin-login input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #334155;
+}
+
+.admin-btn {
+  background: #16a34a;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.admin-btn:hover {
+  background: #15803d;
+}
